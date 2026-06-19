@@ -1,0 +1,29 @@
+﻿* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; font-size: 16px; color: #222; background: #fff; }
+a { color: #0645ad; }
+.site-header { padding: 12px 18px; border-bottom: 1px solid #999; background: #f2f2f2; }
+.brand { display: block; margin-bottom: 10px; color: #111; font-size: 20px; font-weight: 700; text-decoration: none; }
+.top-nav { display: flex; gap: 14px; flex-wrap: wrap; }
+.top-nav a { color: #0645ad; }
+.top-nav a.active { font-weight: 700; color: #000; }
+main, .page, .auth-layout, .split-screen { max-width: 900px; margin: 24px auto; padding: 0 16px; display: block; }
+.form-panel, .auth-card, .content-card, .panel, .card, .review, .application-card { margin-bottom: 18px; padding: 0; background: transparent; border: 0; box-shadow: none; }
+h1, h2, h3 { margin: 0 0 12px; font-weight: 700; }
+p { margin: 0 0 12px; line-height: 1.45; }
+.muted, .eyebrow { color: #555; }
+form { display: block; max-width: 520px; }
+label { display: block; margin: 0 0 12px; font-weight: 700; }
+input, select, textarea { display: block; width: 100%; margin-top: 5px; padding: 7px; border: 1px solid #777; border-radius: 0; background: #fff; font: inherit; }
+button, .button { display: inline-block; margin-top: 8px; padding: 8px 14px; border: 1px solid #333; border-radius: 0; background: #e6e6e6; color: #111; font: inherit; font-weight: 700; cursor: pointer; }
+button.primary, .button.primary, .primary { background: #d9e8ff; color: #111; }
+.button.danger { background: #ffd9d9; }
+.actions, .toolbar, .filters { margin: 14px 0; display: flex; gap: 10px; flex-wrap: wrap; }
+.grid, .cards, .application-grid, .admin-grid { display: block; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+th, td { padding: 8px; border: 1px solid #999; text-align: left; vertical-align: top; }
+th { background: #eee; }
+.status, .badge { font-weight: 700; }
+.field-error, .form-message, .errorlist { color: #b00020; }
+.switch, .switch-link { margin-top: 14px; }
+.hero { display: none; }
